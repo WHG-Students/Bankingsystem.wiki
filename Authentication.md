@@ -45,7 +45,67 @@ curl -H "Content-Type: application/json" \
 ```
 
 ##### Other possible responses
-
+ 
 * `401` Unauthorized
+* `422` Unprocessable Entity
 * `429` Too Many Requests
 * `503` Service Unavailable
+
+---
+
+## Register
+
+Create a new banking account, and receive an `access_token`.
+
+### Request Method
+
+`POST`
+
+### Request Endpoint
+
+```
+https://<SERVER_HOST>/api/v1/register
+```
+### Request body
+
+In the request body, provide the following JSON keys with values.
+
+| Key | Type | Description |
+|:-|:-|:-|
+| email | string | The user's registered email |
+| password | string | The user's registered password |
+| first_name | string | The user's first name |
+| last_name | string | The user's last name |
+| age | string | The user's age |
+| address | string | The user's address string |
+
+Do not supply a request body with this method.
+
+### Example
+
+##### Request
+
+```bash
+curl -H "Content-Type: application/json" \
+  -X POST \
+  -d '{"email":"foo@example.org","password":"my_secure_password", "first_name": "John", "last_name": "Smith", "age": "Wed Jun 13 1970 20:00:00 GMT+0200 (Central European Summer Time)", "address": "Deutschland, Bayern, München, Am Wintergarten 3, 80000"}' \
+  https://<SERVER_HOST>/api/v1/register
+```
+
+##### Response
+
+###### Status Code `201`
+###### Content-Type `application/json`
+
+```json
+{
+  "access_key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwiZW1haWwiOiJmb29AZXhhbXBsZS5vcmciLCJpYXQiOjE1MTYyMzkwMjJ9.mz9eibpa7Exbo4e5GY4FnAOv6DeGAugrOb2GzkQ3vRawX7wE3uSUBkfc2ZrnSmZOaS66NV61CtIwis2yG3cP_fZnG-LdRF2Gn2lli1So7V80JLA3_KjqIDUHi3_CWNlCza-RZCE412wmG-umh_ndeIPafjHwfg5Cs1h-VsbXyIyxrrzF7TC0mIRnbknDEWsEWK4njRNXg-ORmJEUDH8FH3C-FLzoxI7CESxZgyNlvzRp9OnjO1p6SScoSiFyLIrLwxVdg0znwADDEA_h78Oi7K_cNw8EYpfsjBVt3s-ce9mfQfRr2eeoxMkM3xsOI7AfXjvJMGxM5Q0DByOXmX_F-A"
+}
+```
+
+##### Other possible responses
+
+* `422` Unprocessable Entity
+* `429` Too Many Requests
+* `503` Service Unavailable
+
