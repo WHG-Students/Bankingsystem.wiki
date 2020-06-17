@@ -1,7 +1,10 @@
 ## Table of Contents
-1. Authentication
-    1. Login
-    2. Registration
-2. Transaction
-3. Deposit
-4. Withdraw
+* [[Authentication|Authentication]]
+  * [Login][1]
+  * [Register][2]
+* [[Transaction|Transaction]]
+* [[Deposit|Deposit]]
+* [[Withdraw|Withdraw]]
+
+[1]: ./Authentication#Login
+[2]: ./Authentication#Register
