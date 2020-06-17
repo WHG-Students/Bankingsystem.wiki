@@ -20,8 +20,6 @@ In the request body, provide the following JSON keys with values.
 | email | string | The user's registered email |
 | password | string | The user's registered password |
 
-Do not supply a request body with this method.
-
 ### Example
 
 ##### Request
@@ -78,8 +76,6 @@ In the request body, provide the following JSON keys with values.
 | last_name | string | The user's last name |
 | age | string | The user's age |
 | address | string | The user's address string |
-
-Do not supply a request body with this method.
 
 ### Example
 
