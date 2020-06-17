@@ -1,5 +1,5 @@
 ###### Bankingsystem Documentation
-* [[Home|.]]
+* [[Home|]]
 * [[Setup|Setup]]
 * [[API Documentation|API-Documentation]]
   * [[Authentication|Authentication]]
