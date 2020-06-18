@@ -122,7 +122,7 @@ curl -H "Content-Type: application/json" \
 
 ---
 
-## Get Transactions
+## Get All Transactions
 
 Get all past transactions about your account.
 
