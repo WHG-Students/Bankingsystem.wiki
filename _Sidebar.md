@@ -3,11 +3,17 @@
 * [[Setup|Setup]]
 * [[API Documentation|API-Documentation]]
   * [[Authentication|Authentication]]
-    * [Login][1]
-    * [Register][2]
+    * [Login][Login]
+    * [Register][Register]
   * [[Transaction|Transaction]]
+    * [Create Transaction][Create]
+    * [Get Transaction][Get]
+    * [Get All Transactions][Get All]
   * [[Deposit|Deposit]]
   * [[Withdraw|Withdraw]]
 
-[1]: ./Authentication#Login
-[2]: ./Authentication#Register
+[Login]: ./Authentication#Login
+[Register]: ./Authentication#Register
+[Create]: ./Transaction#Create%20Transaction
+[Get]: ./Transaction#Get%20Transaction
+[Get All]: ./Transaction#Get%20All%20Transactions
