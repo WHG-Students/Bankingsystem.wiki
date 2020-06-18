@@ -9,7 +9,7 @@ Obtain an `access_token` from the API, by logging in with a password and email a
 ### Request Endpoint
 
 ```
-https://<SERVER_HOST>/api/v1/login
+https://students.trade/api/v1/login
 ```
 ### Request body
 
@@ -62,8 +62,9 @@ Create a new banking account, and receive an `access_token`.
 ### Request Endpoint
 
 ```
-https://<SERVER_HOST>/api/v1/register
+https://students.trade/api/v1/register
 ```
+
 ### Request body
 
 In the request body, provide the following JSON keys with values.
