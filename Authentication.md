@@ -15,10 +15,10 @@ https://students.trade/api/v1/login
 
 In the request body, provide the following JSON keys with values.
 
-| Key | Type | Description |
-|:-|:-|:-|
-| email | string | The user's registered email |
-| password | string | The user's registered password |
+| Key | Type | Description | Required |
+|:-|:-|:-|:-|
+| email | string | The user's registered email | ✔ |
+| password | string | The user's registered password | ✔ |
 
 ### Example
 
@@ -69,14 +69,14 @@ https://students.trade/api/v1/register
 
 In the request body, provide the following JSON keys with values.
 
-| Key | Type | Description |
-|:-|:-|:-|
-| email | string | The user's registered email |
-| password | string | The user's registered password |
-| first_name | string | The user's first name |
-| last_name | string | The user's last name |
-| age | string | The user's age |
-| address | string | The user's address string |
+| Key | Type | Description | Required |
+|:-|:-|:-|:-|
+| email | string | The user's registered email | ✔ |
+| password | string | The user's registered password | ✔ |
+| first_name | string | The user's first name | ✔ |
+| last_name | string | The user's last name | ✔ |
+| age | string | The user's age | ✔ |
+| address | string | The user's address string | ✔ |
 
 ### Example
 
