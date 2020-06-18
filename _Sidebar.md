@@ -12,8 +12,8 @@
   * [[Deposit|Deposit]]
   * [[Withdraw|Withdraw]]
 
-[Login]: ./Authentication#Login
-[Register]: ./Authentication#Register
-[Create]: ./Transaction#Create-Transaction
-[Get]: ./Transaction#Get-Transaction
-[Get All]: ./Transaction#Get-All-Transactions
+[Login]: ./Authentication#login
+[Register]: ./Authentication#register
+[Create]: ./Transaction#create-transaction
+[Get]: ./Transaction#get-transaction
+[Get All]: ./Transaction#get-all-transactions
