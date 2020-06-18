@@ -14,6 +14,6 @@
 
 [Login]: ./Authentication#Login
 [Register]: ./Authentication#Register
-[Create]: ./Transaction#Create%20Transaction
-[Get]: ./Transaction#Get%20Transaction
-[Get All]: ./Transaction#Get%20All%20Transactions
+[Create]: ./Transaction#Create-Transaction
+[Get]: ./Transaction#Get-Transaction
+[Get All]: ./Transaction#Get-All-Transactions
