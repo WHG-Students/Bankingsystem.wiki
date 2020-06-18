@@ -27,8 +27,8 @@ In the request body, provide the following JSON keys with values.
 ```bash
 curl -H "Content-Type: application/json" \
   -X POST \
-  -d '{"email":"foo@example.org","password":"my_secure_password"}' \
-  https://<SERVER_HOST>/api/v1/login
+  -d '{"email":"foo@students.trade","password":"my_secure_password"}' \
+  https://students.trade/api/v1/login
 ```
 
 ##### Response
@@ -85,8 +85,8 @@ In the request body, provide the following JSON keys with values.
 ```bash
 curl -H "Content-Type: application/json" \
   -X POST \
-  -d '{"email":"foo@example.org","password":"my_secure_password", "first_name": "John", "last_name": "Smith", "age": "Wed Jun 13 1970 20:00:00 GMT+0200 (Central European Summer Time)", "address": "Deutschland, Bayern, München, Am Wintergarten 3, 80000"}' \
-  https://<SERVER_HOST>/api/v1/register
+  -d '{"email":"foo@students.trade","password":"my_secure_password", "first_name": "John", "last_name": "Smith", "age": "Wed Jun 13 1970 20:00:00 GMT+0200 (Central European Summer Time)", "address": "Deutschland, Bayern, München, Am Wintergarten 3, 80000"}' \
+  https://students.trade/api/v1/register
 ```
 
 ##### Response
