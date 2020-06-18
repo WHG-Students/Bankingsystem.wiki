@@ -10,10 +10,18 @@
     * [Get Transaction][Get]
     * [Get All Transactions][Get All]
   * [[Deposit|Deposit]]
+    * [Make Deposit][Make Deposit]
+    * [Get All Deposits][Get All Deposits]
   * [[Withdraw|Withdraw]]
+    * [Withdraw Amount][Withdraw Amount]
+    * [Get All Withdrawals][Get All Withdrawals]
 
 [Login]: ./Authentication#login
 [Register]: ./Authentication#register
 [Create]: ./Transaction#create-transaction
 [Get]: ./Transaction#get-transaction
 [Get All]: ./Transaction#get-all-transactions
+[Make Deposit]: ./Deposit#make-deposit
+[Get All Deposits]: ./Deposit#get-all-deposits
+[Withdraw Amount]: ./Withdraw#withdraw-amount
+[Get All Withdrawals]: ./Withdraw#get-all-withdrawals
