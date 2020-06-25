@@ -45,8 +45,9 @@ curl -H "Content-Type: application/json" \
 ##### Other possible responses
  
 * `401` Unauthorized
-* `422` Unprocessable Entity
-* `429` Too Many Requests
+* `412` Precondition Failed
+* `428` Precondition Required
+* `500` Internal Server Error
 * `503` Service Unavailable
 
 ---
@@ -102,7 +103,9 @@ curl -H "Content-Type: application/json" \
 
 ##### Other possible responses
 
-* `422` Unprocessable Entity
-* `429` Too Many Requests
+* `409` Conflict
+* `412` Precondition Failed
+* `428` Precondition Required
+* `500` Internal Server Error
 * `503` Service Unavailable
 
