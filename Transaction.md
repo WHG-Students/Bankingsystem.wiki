@@ -19,7 +19,7 @@ In the request body, provide the following JSON keys with values.
 | Key | Type | Description | Required |
 |:-|:-|:-|:-|
 | receiver_email | string | The receiver's email address | ✔ |
-| amount | integer | The amount to be send in ***cents*** | ✔ |
+| amount | integer | The amount to be sent in ***cents*** | ✔ |
 | title | string | The use for the transaction | ✖ |
 
 ### Headers
