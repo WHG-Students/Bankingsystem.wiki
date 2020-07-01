@@ -18,7 +18,7 @@ In the request body, provide the following JSON keys with values.
 
 | Key | Type | Description | Required |
 |:-|:-|:-|:-|
-| amount | integer | The amount to be send in ***cents*** | ✔ |
+| amount | integer | The amount to be sent in ***cents*** | ✔ |
 
 ### Headers
 
