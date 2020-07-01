@@ -20,7 +20,7 @@ In the request body, provide the following JSON keys with values.
 |:-|:-|:-|:-|
 | receiver_email | string | The receiver's email address | ✔ |
 | amount | integer | The amount to be send in ***cents*** | ✔ |
-| name | string | The use for the transaction | ✖ |
+| title | string | The use for the transaction | ✖ |
 
 ### Headers
 
@@ -36,7 +36,7 @@ In the request body, provide the following JSON keys with values.
 curl -H "Content-Type: application/json" \
   -H "Authorization: Bearer eyJhbG..."
   -X POST \
-  -d '{"sender_email":"sender@students.trade","receiver_email":"receiver@students.trade", "amount": 5000, "name": "Payed for item foo"}' \
+  -d '{"sender_email":"sender@students.trade","receiver_email":"receiver@students.trade", "amount": 5000, "title": "Payed for item foo"}' \
   https://students.trade/api/v1/transactions
 ```
 
@@ -51,7 +51,7 @@ curl -H "Content-Type: application/json" \
   "sender": "sender@students.trade",
   "receiver": "receiver@students.trade",
   "amount": 5000,
-  "name": "Payed for item foo",
+  "title": "Payed for item foo",
   "created_on": "Wed Jun 14 2020 20:00:00 GMT+0200 (Central European Summer Time)"
 }
 ```
@@ -106,7 +106,7 @@ curl -H "Content-Type: application/json" \
   "sender": "sender@students.trade",
   "receiver": "receiver@students.trade",
   "amount": 5000,
-  "name": "Payed for item foo",
+  "title": "Payed for item foo",
   "created_on": "Wed Jun 14 2020 20:00:00 GMT+0200 (Central European Summer Time)"
 }
 ```
