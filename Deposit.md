@@ -18,7 +18,7 @@ In the request body, provide the following JSON keys with values.
 
 | Key | Type | Description | Required |
 |:-|:-|:-|:-|
-| amount | integer | The amount to be send in ***cents*** | ✔ |
+| amount | integer | The amount to be sent in ***cents*** | ✔ |
 
 ### Headers
 
@@ -45,17 +45,22 @@ curl -H "Content-Type: application/json" \
 
 ```json
 {
-  "id": 111111111111,
-  "amount": 5000,
-  "created_on": "Wed Jun 14 2020 20:00:00 GMT+0200 (Central European Summer Time)"
-}
+  "id": 4,
+  "type": "withdrawal",
+  "amount": 325,
+  "creditAccount": 1,
+  "createdAt": "2020-07-01T21:10:14.000Z"
+},
 ```
 
 ##### Other possible responses
  
+* `400` Bad Request
 * `401` Unauthorized
+* `404` Not Found
 * `412` Precondition Failed
-* `503` Service Unavailable
+* `428` Precondition Required
+* `500` Internal Server Error
 
 ---
 ## Get All Deposits
@@ -91,15 +96,17 @@ curl -H "Content-Type: application/json" \
 
 ##### Response
 
-###### Status Code `201`
+###### Status Code `200`
 ###### Content-Type `application/json`
 
 ```json
 [
   {
-    "id": 111111111111,
-    "amount": 5000,
-    "created_on": "Wed Jun 14 2020 20:00:00 GMT+0200 (Central European Summer Time)"
+   "id": 4,
+    "type": "withdrawal",
+    "amount": 325,
+    "creditAccount": 1,
+    "createdAt": "2020-07-01T21:10:14.000Z"
   },
   ...
 ]
@@ -108,6 +115,9 @@ curl -H "Content-Type: application/json" \
 ##### Other possible responses
  
 * `401` Unauthorized
-* `503` Service Unavailable
+* `404` Not Found
+* `412` Precondition Failed
+* `428` Precondition Required
+* `500` Internal Server Error
 
 [Login]: ./Authentication#Login
