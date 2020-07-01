@@ -7,7 +7,6 @@
     * [Register][Register]
   * [[Transaction|Transaction]]
     * [Create Transaction][Create]
-    * [Get Transaction][Get]
     * [Get All Transactions][Get All]
   * [[Deposit|Deposit]]
     * [Deposit Amount][Deposit Amount]
@@ -19,7 +18,6 @@
 [Login]: ./Authentication#login
 [Register]: ./Authentication#register
 [Create]: ./Transaction#create-transaction
-[Get]: ./Transaction#get-transaction
 [Get All]: ./Transaction#get-all-transactions
 [Deposit Amount]: ./Deposit#deposit-amount
 [Get All Deposits]: ./Deposit#get-all-deposits
