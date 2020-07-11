@@ -110,3 +110,54 @@ curl -H "Content-Type: application/json" \
 * `500` Internal Server Error
 * `503` Service Unavailable
 
+## Credit Account
+
+Retrieve the Credit Account Information from your account.
+
+### Request Method
+
+`GET`
+
+### Request Endpoint
+
+```
+https://students.trade/api/v1/creditAccount
+```
+
+### Headers
+
+| Name | Value |
+|:-----|:------|
+| Authorization | Bearer [<access_token>][Login] |
+
+### Example
+
+##### Request
+
+```bash
+curl -H "Content-Type: application/json" \
+  -X POST \
+  https://students.trade/api/v1/creditAccount
+```
+
+##### Response
+
+###### Status Code `200`
+###### Content-Type `application/json`
+
+```json
+{
+  "id": 2,
+  "balance": 4480,
+  "maxAllowance": -5000,
+  "createdAt": "2020-07-06T15:04:27.000Z",
+  "updatedAt": "2020-07-11T11:34:37.000Z"
+}
+```
+
+##### Other possible responses
+ 
+* `401` Unauthorized
+* `500` Internal Server Error
+* `503` Service Unavailable
+
