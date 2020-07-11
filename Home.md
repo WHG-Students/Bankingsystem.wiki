@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Setup][1]
 * [API Documentation][2]
-  * [[Authentication|Authentication]]
+  * [[Account|Authentication]]
     * [Login][Login]
     * [Register][Register]
   * [[Transaction|Transaction]]
