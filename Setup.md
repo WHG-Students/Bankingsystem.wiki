@@ -6,8 +6,10 @@
 * Install the [Docker Engine][2] and then [Docker Compose][3]
 
 ## Running the project
-* Run `lerna bootstrap --hoist` (Required after dependencies change)
-* Run `docker-compose up`
+
+### Development Setup
+* Run `yarn` (Required after dependencies change)
+* Run `yarn serve`
 
 _The API will start on port 3000 and the Panel on port 8080_
 
