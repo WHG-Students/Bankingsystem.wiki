@@ -2,7 +2,7 @@
 * [[Home|]]
 * [[Setup|Setup]]
 * [[API Documentation|API-Documentation]]
-  * [[Authentication|Authentication]]
+  * [[Account|Authentication]]
     * [Login][Login]
     * [Register][Register]
   * [[Transaction|Transaction]]
