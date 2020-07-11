@@ -2,9 +2,10 @@
 * [[Home|]]
 * [[Setup|Setup]]
 * [[API Documentation|API-Documentation]]
-  * [[Account|Authentication]]
+  * [[Account|Account]]
     * [Login][Login]
     * [Register][Register]
+    * [Get Credit Account][Credit Account]
   * [[Transaction|Transaction]]
     * [Create Transaction][Create]
     * [Get All Transactions][Get All]
@@ -15,8 +16,9 @@
     * [Withdraw Amount][Withdraw Amount]
     * [Get All Withdrawals][Get All Withdrawals]
 
-[Login]: ./Authentication#login
-[Register]: ./Authentication#register
+[Login]: ./Account#login
+[Register]: ./Account#register
+[Credit Account]: ./Account#credit-account
 [Create]: ./Transaction#create-transaction
 [Get All]: ./Transaction#get-all-transactions
 [Deposit Amount]: ./Deposit#deposit-amount
