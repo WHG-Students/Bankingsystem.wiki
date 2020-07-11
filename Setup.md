@@ -19,7 +19,7 @@
 #### Reverse Proxy
 
 ##### Nginx Example
-```
+```conf
 server {
     server_name domain.tld;
 
