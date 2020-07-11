@@ -1,6 +1,7 @@
 ###### Bankingsystem Documentation
 * [[Home|]]
 * [[Setup|Setup]]
+* [[Architecture|Architecture]]
 * [[API Documentation|API-Documentation]]
   * [[Account|Account]]
     * [Login][Login]
