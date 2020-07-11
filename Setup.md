@@ -19,6 +19,7 @@
 #### Reverse Proxy
 
 ##### Nginx Example
+```
 server {
     server_name domain.tld;
 
@@ -33,6 +34,7 @@ server {
     }
     ...
 }
+```
 
 [1]: https://nodejs.org/en/download/
 [2]: https://docs.docker.com/engine/install/#server
