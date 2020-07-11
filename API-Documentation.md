@@ -1,5 +1,5 @@
 ## Table of Contents
-* [[Authentication|Authentication]]
+* [[Account|Authentication]]
   * [Login][Login]
   * [Register][Register]
 * [[Transaction|Transaction]]
