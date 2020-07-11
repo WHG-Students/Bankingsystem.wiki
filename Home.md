@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Setup][1]
-* [API Documentation][2]
+* [Architecture][2]
+* [API Documentation][3]
   * [[Account|Account]]
     * [Login][Login]
     * [Register][Register]
@@ -26,4 +27,5 @@
 [Get All Withdrawals]: ./Withdraw#get-all-withdrawals
 
 [1]: ./Setup
-[2]: ./API-Documentation
+[2]: ./Architecture
+[3]: ./API-Documentation
