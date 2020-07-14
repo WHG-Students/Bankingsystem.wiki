@@ -13,8 +13,14 @@
 * Run `yarn serve`
 
 ### Production Setup
+* Pull the Source Code from the **master** branch
 * Run `docker-compose -f docker-compose.prod.yml up -d`
 * Setup a [reverse proxy][4] to access the servers.
+
+If there are any changes, you can
+* Stop containers with `docker-compose -f docker-compose.prod.yml stop`
+* Run `docker-compose -f docker-compose.prod.yml --build`
+* Rerun `docker-compose -f docker-compose.prod.yml up -d`
 
 #### Reverse Proxy
 
