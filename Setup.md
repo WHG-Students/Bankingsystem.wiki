@@ -17,7 +17,7 @@
 * Run `docker-compose -f docker-compose.prod.yml up -d`
 * Setup a [reverse proxy][4] to access the servers.
 
-If there are any changes, you can
+To update your version, you can run
 * Stop containers with `docker-compose -f docker-compose.prod.yml stop`
 * Run `docker-compose -f docker-compose.prod.yml --build`
 * Rerun `docker-compose -f docker-compose.prod.yml up -d`
