@@ -19,7 +19,7 @@
 
 To update your version, you can run
 * Stop containers with `docker-compose -f docker-compose.prod.yml stop`
-* Run `docker-compose -f docker-compose.prod.yml --build`
+* Run `docker-compose -f docker-compose.prod.yml build`
 * Rerun `docker-compose -f docker-compose.prod.yml up -d`
 
 #### Reverse Proxy
